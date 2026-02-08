@@ -1,0 +1,1720 @@
+{
+  "levels": [
+    {
+      "name": "Meadow Gate",
+      "kind": "normal",
+      "spawn": [
+        72,
+        360
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          100,
+          408,
+          150,
+          24
+        ],
+        [
+          300,
+          346,
+          140,
+          24
+        ],
+        [
+          500,
+          292,
+          150,
+          24
+        ],
+        [
+          710,
+          350,
+          170,
+          24
+        ],
+        [
+          810,
+          240,
+          120,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          170,
+          374
+        ],
+        [
+          370,
+          312
+        ],
+        [
+          570,
+          258
+        ],
+        [
+          790,
+          316
+        ],
+        [
+          870,
+          206
+        ],
+        [
+          860,
+          458
+        ]
+      ],
+      "checkpoints": [
+        [
+          268,
+          274,
+          22,
+          72
+        ],
+        [
+          742,
+          278,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "walker",
+          "x": 120,
+          "y": 460,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 20,
+          "patrol_right": 260,
+          "speed": 120,
+          "hp": 2,
+          "touch_damage": 1
+        },
+        {
+          "type": "walker",
+          "x": 530,
+          "y": 260,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 500,
+          "patrol_right": 650,
+          "speed": 115,
+          "hp": 2,
+          "touch_damage": 1
+        },
+        {
+          "type": "shooter",
+          "x": 835,
+          "y": 208,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 820,
+          "patrol_right": 930,
+          "speed": 0,
+          "hp": 3,
+          "touch_damage": 1,
+          "fire_interval": 1.8,
+          "projectile_speed": 235
+        }
+      ],
+      "goal": [
+        910,
+        144,
+        48,
+        96
+      ],
+      "background": "background_level1.png",
+      "bonus_coins": 6
+    },
+    {
+      "name": "Canyon Steps",
+      "kind": "normal",
+      "spawn": [
+        64,
+        360
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          150,
+          432,
+          130,
+          24
+        ],
+        [
+          320,
+          372,
+          120,
+          24
+        ],
+        [
+          470,
+          312,
+          120,
+          24
+        ],
+        [
+          620,
+          252,
+          130,
+          24
+        ],
+        [
+          790,
+          192,
+          130,
+          24
+        ],
+        [
+          640,
+          432,
+          220,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          220,
+          398
+        ],
+        [
+          390,
+          338
+        ],
+        [
+          540,
+          278
+        ],
+        [
+          685,
+          218
+        ],
+        [
+          855,
+          158
+        ],
+        [
+          730,
+          398
+        ],
+        [
+          900,
+          458
+        ]
+      ],
+      "checkpoints": [
+        [
+          340,
+          300,
+          22,
+          72
+        ],
+        [
+          808,
+          120,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "walker",
+          "x": 210,
+          "y": 460,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 80,
+          "patrol_right": 340,
+          "speed": 125,
+          "hp": 2,
+          "touch_damage": 1
+        },
+        {
+          "type": "shooter",
+          "x": 495,
+          "y": 280,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 470,
+          "patrol_right": 590,
+          "speed": 0,
+          "hp": 3,
+          "touch_damage": 1,
+          "fire_interval": 1.6,
+          "projectile_speed": 245
+        },
+        {
+          "type": "walker",
+          "x": 680,
+          "y": 220,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 620,
+          "patrol_right": 760,
+          "speed": 120,
+          "hp": 3,
+          "touch_damage": 1
+        }
+      ],
+      "goal": [
+        905,
+        96,
+        48,
+        96
+      ],
+      "background": "background_level2.png",
+      "bonus_coins": 7
+    },
+    {
+      "name": "Vine Colossus",
+      "kind": "boss",
+      "clear_enemies": true,
+      "spawn": [
+        70,
+        404
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          100,
+          430,
+          160,
+          24
+        ],
+        [
+          300,
+          430,
+          130,
+          24
+        ],
+        [
+          500,
+          430,
+          130,
+          24
+        ],
+        [
+          710,
+          430,
+          160,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          180,
+          396
+        ],
+        [
+          360,
+          396
+        ],
+        [
+          560,
+          396
+        ],
+        [
+          760,
+          396
+        ]
+      ],
+      "checkpoints": [
+        [
+          420,
+          358,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "boss",
+          "x": 730,
+          "y": 358,
+          "w": 96,
+          "h": 72,
+          "patrol_left": 540,
+          "patrol_right": 920,
+          "speed": 90,
+          "hp": 14,
+          "touch_damage": 2,
+          "fire_interval": 1.14,
+          "projectile_speed": 246
+        },
+        {
+          "type": "shooter",
+          "x": 540,
+          "y": 398,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 500,
+          "patrol_right": 640,
+          "speed": 0,
+          "hp": 4,
+          "touch_damage": 1,
+          "fire_interval": 1.55,
+          "projectile_speed": 230
+        }
+      ],
+      "goal": [
+        905,
+        334,
+        48,
+        96
+      ],
+      "background": "background_level3.png",
+      "bonus_coins": 14
+    },
+    {
+      "name": "Quarry Sprint",
+      "kind": "normal",
+      "spawn": [
+        72,
+        360
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          110,
+          420,
+          130,
+          24
+        ],
+        [
+          280,
+          360,
+          120,
+          24
+        ],
+        [
+          430,
+          410,
+          120,
+          24
+        ],
+        [
+          580,
+          350,
+          120,
+          24
+        ],
+        [
+          730,
+          290,
+          120,
+          24
+        ],
+        [
+          820,
+          220,
+          120,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          180,
+          386
+        ],
+        [
+          350,
+          326
+        ],
+        [
+          500,
+          376
+        ],
+        [
+          650,
+          316
+        ],
+        [
+          800,
+          256
+        ],
+        [
+          890,
+          186
+        ],
+        [
+          890,
+          458
+        ]
+      ],
+      "checkpoints": [
+        [
+          300,
+          288,
+          22,
+          72
+        ],
+        [
+          750,
+          218,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "walker",
+          "x": 120,
+          "y": 460,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 50,
+          "patrol_right": 250,
+          "speed": 126,
+          "hp": 3,
+          "touch_damage": 1
+        },
+        {
+          "type": "walker",
+          "x": 590,
+          "y": 318,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 580,
+          "patrol_right": 700,
+          "speed": 126,
+          "hp": 3,
+          "touch_damage": 1
+        },
+        {
+          "type": "shooter",
+          "x": 840,
+          "y": 188,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 830,
+          "patrol_right": 940,
+          "speed": 0,
+          "hp": 3,
+          "touch_damage": 1,
+          "fire_interval": 1.45,
+          "projectile_speed": 260
+        }
+      ],
+      "goal": [
+        900,
+        124,
+        48,
+        96
+      ],
+      "background": "background_level4.png",
+      "bonus_coins": 8
+    },
+    {
+      "name": "Frost Spire",
+      "kind": "normal",
+      "spawn": [
+        56,
+        370
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          90,
+          440,
+          150,
+          24
+        ],
+        [
+          250,
+          380,
+          120,
+          24
+        ],
+        [
+          420,
+          320,
+          140,
+          24
+        ],
+        [
+          590,
+          260,
+          140,
+          24
+        ],
+        [
+          770,
+          200,
+          140,
+          24
+        ],
+        [
+          620,
+          440,
+          220,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          160,
+          406
+        ],
+        [
+          320,
+          346
+        ],
+        [
+          490,
+          286
+        ],
+        [
+          660,
+          226
+        ],
+        [
+          840,
+          166
+        ],
+        [
+          730,
+          406
+        ],
+        [
+          910,
+          458
+        ],
+        [
+          520,
+          458
+        ]
+      ],
+      "checkpoints": [
+        [
+          270,
+          308,
+          22,
+          72
+        ],
+        [
+          790,
+          128,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "shooter",
+          "x": 130,
+          "y": 408,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 90,
+          "patrol_right": 240,
+          "speed": 0,
+          "hp": 3,
+          "touch_damage": 1,
+          "fire_interval": 1.5,
+          "projectile_speed": 250
+        },
+        {
+          "type": "walker",
+          "x": 620,
+          "y": 228,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 590,
+          "patrol_right": 730,
+          "speed": 132,
+          "hp": 3,
+          "touch_damage": 1
+        },
+        {
+          "type": "walker",
+          "x": 770,
+          "y": 168,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 770,
+          "patrol_right": 910,
+          "speed": 126,
+          "hp": 4,
+          "touch_damage": 1
+        }
+      ],
+      "goal": [
+        900,
+        104,
+        48,
+        96
+      ],
+      "background": "background_level5.png",
+      "bonus_coins": 9
+    },
+    {
+      "name": "Iron Core",
+      "kind": "boss",
+      "clear_enemies": true,
+      "spawn": [
+        70,
+        404
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          110,
+          430,
+          160,
+          24
+        ],
+        [
+          320,
+          430,
+          140,
+          24
+        ],
+        [
+          520,
+          430,
+          140,
+          24
+        ],
+        [
+          740,
+          430,
+          150,
+          24
+        ],
+        [
+          420,
+          330,
+          120,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          190,
+          396
+        ],
+        [
+          390,
+          396
+        ],
+        [
+          590,
+          396
+        ],
+        [
+          790,
+          396
+        ],
+        [
+          480,
+          296
+        ]
+      ],
+      "checkpoints": [
+        [
+          420,
+          258,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "boss",
+          "x": 760,
+          "y": 358,
+          "w": 96,
+          "h": 72,
+          "patrol_left": 570,
+          "patrol_right": 925,
+          "speed": 96,
+          "hp": 18,
+          "touch_damage": 2,
+          "fire_interval": 1.04,
+          "projectile_speed": 262
+        },
+        {
+          "type": "shooter",
+          "x": 290,
+          "y": 398,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 250,
+          "patrol_right": 430,
+          "speed": 0,
+          "hp": 4,
+          "touch_damage": 1,
+          "fire_interval": 1.5,
+          "projectile_speed": 240
+        }
+      ],
+      "goal": [
+        905,
+        334,
+        48,
+        96
+      ],
+      "background": "background_level6.png",
+      "bonus_coins": 16
+    },
+    {
+      "name": "Sunset Ruins",
+      "kind": "normal",
+      "spawn": [
+        62,
+        360
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          120,
+          430,
+          120,
+          24
+        ],
+        [
+          260,
+          370,
+          120,
+          24
+        ],
+        [
+          390,
+          310,
+          120,
+          24
+        ],
+        [
+          530,
+          250,
+          130,
+          24
+        ],
+        [
+          690,
+          310,
+          120,
+          24
+        ],
+        [
+          820,
+          250,
+          120,
+          24
+        ],
+        [
+          650,
+          430,
+          220,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          180,
+          396
+        ],
+        [
+          320,
+          336
+        ],
+        [
+          450,
+          276
+        ],
+        [
+          590,
+          216
+        ],
+        [
+          750,
+          276
+        ],
+        [
+          880,
+          216
+        ],
+        [
+          760,
+          396
+        ],
+        [
+          900,
+          458
+        ]
+      ],
+      "checkpoints": [
+        [
+          408,
+          238,
+          22,
+          72
+        ],
+        [
+          836,
+          178,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "walker",
+          "x": 130,
+          "y": 398,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 120,
+          "patrol_right": 240,
+          "speed": 130,
+          "hp": 3,
+          "touch_damage": 1
+        },
+        {
+          "type": "shooter",
+          "x": 550,
+          "y": 218,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 530,
+          "patrol_right": 660,
+          "speed": 0,
+          "hp": 4,
+          "touch_damage": 1,
+          "fire_interval": 1.4,
+          "projectile_speed": 275
+        },
+        {
+          "type": "walker",
+          "x": 840,
+          "y": 218,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 820,
+          "patrol_right": 940,
+          "speed": 132,
+          "hp": 4,
+          "touch_damage": 1
+        }
+      ],
+      "goal": [
+        905,
+        154,
+        48,
+        96
+      ],
+      "background": "background_level7.png",
+      "bonus_coins": 9
+    },
+    {
+      "name": "Rail Cavern",
+      "kind": "normal",
+      "spawn": [
+        62,
+        366
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          100,
+          440,
+          130,
+          24
+        ],
+        [
+          240,
+          380,
+          130,
+          24
+        ],
+        [
+          420,
+          380,
+          120,
+          24
+        ],
+        [
+          560,
+          320,
+          120,
+          24
+        ],
+        [
+          700,
+          260,
+          130,
+          24
+        ],
+        [
+          830,
+          320,
+          120,
+          24
+        ],
+        [
+          600,
+          440,
+          220,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          160,
+          406
+        ],
+        [
+          300,
+          346
+        ],
+        [
+          480,
+          346
+        ],
+        [
+          620,
+          286
+        ],
+        [
+          760,
+          226
+        ],
+        [
+          890,
+          286
+        ],
+        [
+          730,
+          406
+        ],
+        [
+          920,
+          458
+        ]
+      ],
+      "checkpoints": [
+        [
+          258,
+          308,
+          22,
+          72
+        ],
+        [
+          715,
+          188,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "walker",
+          "x": 110,
+          "y": 408,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 90,
+          "patrol_right": 230,
+          "speed": 132,
+          "hp": 4,
+          "touch_damage": 1
+        },
+        {
+          "type": "shooter",
+          "x": 600,
+          "y": 288,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 560,
+          "patrol_right": 690,
+          "speed": 0,
+          "hp": 4,
+          "touch_damage": 1,
+          "fire_interval": 1.35,
+          "projectile_speed": 280
+        },
+        {
+          "type": "walker",
+          "x": 850,
+          "y": 288,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 830,
+          "patrol_right": 940,
+          "speed": 136,
+          "hp": 4,
+          "touch_damage": 1
+        }
+      ],
+      "goal": [
+        905,
+        224,
+        48,
+        96
+      ],
+      "background": "background_level8.png",
+      "bonus_coins": 11
+    },
+    {
+      "name": "Ember Regent",
+      "kind": "boss",
+      "clear_enemies": true,
+      "spawn": [
+        70,
+        404
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          120,
+          430,
+          150,
+          24
+        ],
+        [
+          320,
+          430,
+          140,
+          24
+        ],
+        [
+          520,
+          430,
+          140,
+          24
+        ],
+        [
+          730,
+          430,
+          150,
+          24
+        ],
+        [
+          430,
+          340,
+          120,
+          24
+        ],
+        [
+          620,
+          340,
+          120,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          190,
+          396
+        ],
+        [
+          390,
+          396
+        ],
+        [
+          590,
+          396
+        ],
+        [
+          790,
+          396
+        ],
+        [
+          490,
+          306
+        ],
+        [
+          680,
+          306
+        ]
+      ],
+      "checkpoints": [
+        [
+          420,
+          268,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "boss",
+          "x": 760,
+          "y": 358,
+          "w": 96,
+          "h": 72,
+          "patrol_left": 560,
+          "patrol_right": 926,
+          "speed": 102,
+          "hp": 21,
+          "touch_damage": 2,
+          "fire_interval": 0.98,
+          "projectile_speed": 278
+        },
+        {
+          "type": "shooter",
+          "x": 450,
+          "y": 308,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 430,
+          "patrol_right": 550,
+          "speed": 0,
+          "hp": 5,
+          "touch_damage": 1,
+          "fire_interval": 1.3,
+          "projectile_speed": 270
+        },
+        {
+          "type": "shooter",
+          "x": 650,
+          "y": 308,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 620,
+          "patrol_right": 740,
+          "speed": 0,
+          "hp": 5,
+          "touch_damage": 1,
+          "fire_interval": 1.3,
+          "projectile_speed": 270
+        }
+      ],
+      "goal": [
+        905,
+        334,
+        48,
+        96
+      ],
+      "background": "background_level9.png",
+      "bonus_coins": 18
+    },
+    {
+      "name": "Star Bridge",
+      "kind": "normal",
+      "spawn": [
+        64,
+        362
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          90,
+          430,
+          140,
+          24
+        ],
+        [
+          240,
+          370,
+          110,
+          24
+        ],
+        [
+          370,
+          310,
+          110,
+          24
+        ],
+        [
+          500,
+          250,
+          120,
+          24
+        ],
+        [
+          640,
+          190,
+          120,
+          24
+        ],
+        [
+          790,
+          250,
+          140,
+          24
+        ],
+        [
+          650,
+          430,
+          220,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          150,
+          396
+        ],
+        [
+          300,
+          336
+        ],
+        [
+          430,
+          276
+        ],
+        [
+          560,
+          216
+        ],
+        [
+          700,
+          156
+        ],
+        [
+          860,
+          216
+        ],
+        [
+          770,
+          396
+        ],
+        [
+          910,
+          458
+        ],
+        [
+          520,
+          458
+        ],
+        [
+          560,
+          458
+        ]
+      ],
+      "checkpoints": [
+        [
+          248,
+          298,
+          22,
+          72
+        ],
+        [
+          648,
+          118,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "walker",
+          "x": 120,
+          "y": 398,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 90,
+          "patrol_right": 230,
+          "speed": 136,
+          "hp": 3,
+          "touch_damage": 1
+        },
+        {
+          "type": "walker",
+          "x": 650,
+          "y": 158,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 640,
+          "patrol_right": 760,
+          "speed": 140,
+          "hp": 3,
+          "touch_damage": 1
+        },
+        {
+          "type": "shooter",
+          "x": 800,
+          "y": 218,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 790,
+          "patrol_right": 930,
+          "speed": 0,
+          "hp": 4,
+          "touch_damage": 1,
+          "fire_interval": 1.3,
+          "projectile_speed": 291
+        }
+      ],
+      "goal": [
+        900,
+        154,
+        48,
+        96
+      ],
+      "background": "background_level10.png",
+      "bonus_coins": 12
+    },
+    {
+      "name": "Storm Citadel",
+      "kind": "normal",
+      "spawn": [
+        54,
+        372
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          80,
+          448,
+          130,
+          24
+        ],
+        [
+          230,
+          388,
+          120,
+          24
+        ],
+        [
+          370,
+          328,
+          120,
+          24
+        ],
+        [
+          520,
+          268,
+          120,
+          24
+        ],
+        [
+          660,
+          208,
+          120,
+          24
+        ],
+        [
+          810,
+          148,
+          130,
+          24
+        ],
+        [
+          620,
+          448,
+          240,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          140,
+          414
+        ],
+        [
+          290,
+          354
+        ],
+        [
+          430,
+          294
+        ],
+        [
+          580,
+          234
+        ],
+        [
+          720,
+          174
+        ],
+        [
+          870,
+          114
+        ],
+        [
+          760,
+          414
+        ],
+        [
+          920,
+          458
+        ],
+        [
+          500,
+          458
+        ],
+        [
+          560,
+          458
+        ]
+      ],
+      "checkpoints": [
+        [
+          245,
+          316,
+          22,
+          72
+        ],
+        [
+          670,
+          136,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "shooter",
+          "x": 110,
+          "y": 416,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 80,
+          "patrol_right": 210,
+          "speed": 0,
+          "hp": 4,
+          "touch_damage": 1,
+          "fire_interval": 1.35,
+          "projectile_speed": 281
+        },
+        {
+          "type": "walker",
+          "x": 540,
+          "y": 236,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 520,
+          "patrol_right": 640,
+          "speed": 144,
+          "hp": 4,
+          "touch_damage": 1
+        },
+        {
+          "type": "shooter",
+          "x": 830,
+          "y": 116,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 810,
+          "patrol_right": 940,
+          "speed": 0,
+          "hp": 4,
+          "touch_damage": 1,
+          "fire_interval": 1.25,
+          "projectile_speed": 296
+        }
+      ],
+      "goal": [
+        900,
+        52,
+        48,
+        96
+      ],
+      "background": "background_level11.png",
+      "bonus_coins": 13
+    },
+    {
+      "name": "Clockwork Monarch",
+      "kind": "boss",
+      "clear_enemies": true,
+      "spawn": [
+        68,
+        404
+      ],
+      "solids": [
+        [
+          0,
+          492,
+          960,
+          48
+        ],
+        [
+          110,
+          430,
+          160,
+          24
+        ],
+        [
+          320,
+          430,
+          140,
+          24
+        ],
+        [
+          520,
+          430,
+          140,
+          24
+        ],
+        [
+          740,
+          430,
+          170,
+          24
+        ],
+        [
+          420,
+          340,
+          120,
+          24
+        ],
+        [
+          620,
+          340,
+          120,
+          24
+        ],
+        [
+          780,
+          300,
+          120,
+          24
+        ]
+      ],
+      "coins": [
+        [
+          190,
+          396
+        ],
+        [
+          390,
+          396
+        ],
+        [
+          590,
+          396
+        ],
+        [
+          790,
+          396
+        ],
+        [
+          490,
+          306
+        ],
+        [
+          690,
+          306
+        ],
+        [
+          840,
+          266
+        ]
+      ],
+      "checkpoints": [
+        [
+          430,
+          268,
+          22,
+          72
+        ],
+        [
+          790,
+          228,
+          22,
+          72
+        ]
+      ],
+      "enemies": [
+        {
+          "type": "boss",
+          "x": 770,
+          "y": 358,
+          "w": 96,
+          "h": 72,
+          "patrol_left": 560,
+          "patrol_right": 930,
+          "speed": 108,
+          "hp": 24,
+          "touch_damage": 3,
+          "fire_interval": 0.9,
+          "projectile_speed": 296
+        },
+        {
+          "type": "shooter",
+          "x": 650,
+          "y": 308,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 620,
+          "patrol_right": 740,
+          "speed": 0,
+          "hp": 5,
+          "touch_damage": 1,
+          "fire_interval": 1.25,
+          "projectile_speed": 286
+        },
+        {
+          "type": "walker",
+          "x": 810,
+          "y": 268,
+          "w": 42,
+          "h": 32,
+          "patrol_left": 780,
+          "patrol_right": 900,
+          "speed": 150,
+          "hp": 5,
+          "touch_damage": 2
+        }
+      ],
+      "goal": [
+        905,
+        334,
+        48,
+        96
+      ],
+      "background": "background_level12.png",
+      "bonus_coins": 25
+    }
+  ]
+}

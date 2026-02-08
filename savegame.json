@@ -1,0 +1,13 @@
+{
+  "unlocked_level": 3,
+  "bank_coins": 13,
+  "completed_levels": [
+    1,
+    2
+  ],
+  "upgrades": {
+    "vitality": 1,
+    "blade": 0,
+    "tempo": 0
+  }
+}
